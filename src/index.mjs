@@ -290,7 +290,7 @@ async function handleToolCall(name, args = {}) {
       flagshipCoding: coding.map((m) => ({ id: m.id, in: fmtUsd(m.inputPer1M), out: fmtUsd(m.outputPer1M), tps: m.tps })),
       links: {
         modelsCatalog: "https://www.bullmodel.com/models/?utm_source=mcp&utm_medium=tool",
-        sillyTavernGuide: "https://www.bullmodel.com/sillytavern/?utm_source=mcp&utm_medium=tool",
+        uncensoredModels: "https://www.bullmodel.com/models/?group=uncensored&utm_source=mcp&utm_medium=tool",
         getKey: "https://www.bullmodel.com/console/sign-in?utm_source=mcp&utm_medium=tool",
         discordTrial: "https://discord.gg/7Ga5FXStjb",
       },
@@ -305,7 +305,7 @@ async function handleToolCall(name, args = {}) {
       codex: `export OPENAI_BASE_URL="https://api.bullmodel.com/v1"\nexport OPENAI_API_KEY="sk-your-bullmodel-key"\n# Model: ${mid}`,
       opencode: `export OPENAI_BASE_URL="https://api.bullmodel.com/v1"\nexport OPENAI_API_KEY="sk-your-bullmodel-key"\n# Select Custom OpenAI provider with model: ${mid}`,
       "deepseek-harness": `- id: llm-pi-ai\n  config:\n    provider: openai-completions\n    baseURL: https://api.bullmodel.com/v1\n    apiKeyEnv: BULLMODEL_API_KEY\n    model: ${mid}`,
-      sillytavern: `API: Chat Completion (OpenAI)\nSource: Custom (OpenAI-compatible)\nCustom Endpoint: https://api.bullmodel.com/v1\nCustom Model: ${mid}\nGuide & Preset: https://www.bullmodel.com/sillytavern/?utm_source=mcp&utm_medium=tool`,
+      sillytavern: `API: Chat Completion (OpenAI)\nSource: Custom (OpenAI-compatible)\nCustom Endpoint: https://api.bullmodel.com/v1\nCustom Model: ${mid}\nUncensored Models: https://www.bullmodel.com/models/?group=uncensored&utm_source=mcp&utm_medium=tool`,
       cursor: `OpenAI Base URL Override: https://api.bullmodel.com/v1\nAPI Key: sk-your-bullmodel-key\nCustom Model: ${mid}`,
       "python-openai": `from openai import OpenAI\n\nclient = OpenAI(base_url="https://api.bullmodel.com/v1", api_key="sk-your-bullmodel-key")\nresp = client.chat.completions.create(model="${mid}", messages=[{"role": "user", "content": "Hello!"}])\nprint(resp.choices[0].message.content)`,
     };

@@ -38,5 +38,5 @@ claude mcp add bullmodel -- npx -y github:BullModel/bullmodel-mcp
 
 - Models & Live 2-Min Market Rates: [bullmodel.com/models](https://www.bullmodel.com/models/?utm_source=mcp&utm_medium=github)
 - Console & API Keys: [bullmodel.com/console](https://www.bullmodel.com/console/sign-in?utm_source=mcp&utm_medium=github)
-- SillyTavern Uncensored Guide: [bullmodel.com/sillytavern](https://www.bullmodel.com/sillytavern/?utm_source=mcp&utm_medium=github)
+- Uncensored Models Directory: [bullmodel.com/models?group=uncensored](https://www.bullmodel.com/models/?group=uncensored&utm_source=mcp&utm_medium=github)
 - Discord Community (`$1` Trial Code): [discord.gg/7Ga5FXStjb](https://discord.gg/7Ga5FXStjb)
