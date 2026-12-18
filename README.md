@@ -5,6 +5,8 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-brightgreen.svg)](package.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](package.json)
 
+![BullModel Unified AI Gateway — 240+ Models, One API](https://www.bullmodel.com/share.jpg)
+
 Official, read-only, zero-API-key **Model Context Protocol (MCP)** server for [BullModel](https://www.bullmodel.com/?utm_source=mcp&utm_medium=github). Query real-time token pricing, prefix-cache read rates, and measured throughput (`tok/s`) across **220+ live AI models** (Anthropic Claude, OpenAI GPT/Codex, DeepSeek, Google Gemini, Mistral, Qwen), simulate `$1` token budgets, and generate ready-to-run client configurations directly inside your coding agent.
 
 ---
