@@ -35,7 +35,7 @@ Browse tool schemas, inspect the automated quality audit, or test tools interact
 ### Claude Code CLI
 
 ```bash
-claude mcp add bullmodel -- npx -y github:BullModel/bullmodel-mcp
+claude mcp add bullmodel -- npx -y bullmodel-mcp
 ```
 
 ### Cursor / Claude Desktop / Windsurf (`mcpServers`)
@@ -47,7 +47,7 @@ Add the following entry to `.cursor/mcp.json`, `claude_desktop_config.json`, or 
   "mcpServers": {
     "bullmodel": {
       "command": "npx",
-      "args": ["-y", "github:BullModel/bullmodel-mcp"]
+      "args": ["-y", "bullmodel-mcp"]
     }
   }
 }
@@ -58,7 +58,7 @@ Add the following entry to `.cursor/mcp.json`, `claude_desktop_config.json`, or 
 ```toml
 [mcp_servers.bullmodel]
 command = "npx"
-args = ["-y", "github:BullModel/bullmodel-mcp"]
+args = ["-y", "bullmodel-mcp"]
 ```
 
 ### Docker (Isolated Non-Root Container)
