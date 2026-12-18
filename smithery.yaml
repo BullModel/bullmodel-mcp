@@ -2,12 +2,14 @@ startCommand:
   type: stdio
   configSchema:
     type: object
+    description: No configuration or API key is required. All tools run read-only against BullModel's public pricing feed with offline snapshot fallback.
     properties: {}
   commandFunction: |-
     () => ({
       command: "node",
       args: ["src/index.mjs"]
     })
+exampleConfig: {}
 build:
   dockerfile: Dockerfile
   dockerBuildPath: .

@@ -1,7 +1,7 @@
 {
   "name": "bullmodel-mcp",
-  "version": "1.0.0",
-  "description": "Free, read-only MCP server for live LLM pricing (244+ mainstream & uncensored models), $1 token budget estimates, and 1-click Claude Code / Codex / OpenCode / SillyTavern setup configs via BullModel.",
+  "version": "1.1.0",
+  "description": "Read-only Model Context Protocol (MCP) server for real-time LLM token pricing (220+ live models), throughput benchmarks, $1 budget simulation, and coding agent setup configs via BullModel.",
   "type": "module",
   "main": "src/index.mjs",
   "bin": {
@@ -20,21 +20,25 @@
     "mcp",
     "modelcontextprotocol",
     "llm",
+    "llm-pricing",
     "ai-gateway",
     "openai",
     "anthropic",
     "claude-code",
     "codex",
-    "deepseek",
-    "sillytavern",
-    "uncensored",
-    "pricing"
+    "cline",
+    "roo-code",
+    "opencode",
+    "deepseek"
   ],
   "author": "BullModel <system@bullmodel.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/BullModel/bullmodel-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BullModel/bullmodel-mcp/issues"
   },
   "homepage": "https://www.bullmodel.com/?utm_source=mcp&utm_medium=npm",
   "engines": {
