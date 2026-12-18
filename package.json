@@ -6,7 +6,7 @@
   "type": "module",
   "main": "src/index.mjs",
   "bin": {
-    "bullmodel-mcp": "./src/index.mjs"
+    "bullmodel-mcp": "src/index.mjs"
   },
   "files": [
     "src/",
@@ -37,7 +37,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/BullModel/bullmodel-mcp.git"
+    "url": "git+https://github.com/BullModel/bullmodel-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/BullModel/bullmodel-mcp/issues"
