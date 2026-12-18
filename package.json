@@ -1,5 +1,6 @@
 {
   "name": "bullmodel-mcp",
+  "mcpName": "io.github.BullModel/bullmodel-mcp",
   "version": "1.1.0",
   "description": "Read-only Model Context Protocol (MCP) server for real-time LLM token pricing (220+ live models), throughput benchmarks, $1 budget simulation, and coding agent setup configs via BullModel.",
   "type": "module",
@@ -10,7 +11,8 @@
   "files": [
     "src/",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "server.json"
   ],
   "scripts": {
     "start": "node src/index.mjs",
@@ -40,7 +42,7 @@
   "bugs": {
     "url": "https://github.com/BullModel/bullmodel-mcp/issues"
   },
-  "homepage": "https://www.bullmodel.com/?utm_source=mcp&utm_medium=npm",
+  "homepage": "https://www.bullmodel.com/?utm_source=npm&utm_medium=package",
   "engines": {
     "node": ">=18.0.0"
   }
