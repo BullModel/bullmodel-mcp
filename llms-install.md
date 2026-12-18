@@ -2,7 +2,7 @@
 
 `bullmodel-mcp` is a **zero-API-key, read-only** stdio MCP server that requires Node.js >= 18 (`node` / `npx`) and runs cleanly with zero environment variables or secrets.
 
-## Option A — Recommended (`npx`, zero build step)
+## Option A — Recommended (`npx`, zero install / zero npm login needed)
 
 Add to your MCP settings (`cline_mcp_settings.json`, `~/.cursor/mcp.json`, or VS Code `.vscode/mcp.json`):
 
@@ -11,13 +11,13 @@ Add to your MCP settings (`cline_mcp_settings.json`, `~/.cursor/mcp.json`, or VS
   "mcpServers": {
     "bullmodel": {
       "command": "npx",
-      "args": ["-y", "bullmodel-mcp"]
+      "args": ["-y", "github:BullModel/bullmodel-mcp"]
     }
   }
 }
 ```
 
-## Option B — Direct From GitHub Clone (fallback if installing before npm propagation)
+## Option B — Local Clone (offline-ready / faster cold starts)
 
 ```bash
 git clone https://github.com/BullModel/bullmodel-mcp.git
