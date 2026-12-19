@@ -156,7 +156,10 @@ npm test
 ## Links
 
 - **Live Model Directory & Market Rates**: [bullmodel.com/models](https://www.bullmodel.com/models/?utm_source=mcp&utm_medium=github)
+- **Live Pricing Comparison & Speed Benchmarks**: [bullmodel.com/compare](https://www.bullmodel.com/compare/) · [bullmodel.com/benchmarks](https://www.bullmodel.com/benchmarks/)
 - **Developer & Agent Documentation**: [bullmodel.com/docs](https://www.bullmodel.com/docs/?utm_source=mcp&utm_medium=github)
-- **Console & API Keys**: [bullmodel.com/console](https://www.bullmodel.com/console/sign-in?utm_source=mcp&utm_medium=github)
+- **Console & API Keys (GitHub / Google / Email)**: [bullmodel.com/console](https://www.bullmodel.com/console/sign-in?utm_source=mcp&utm_medium=github)
+- **Python / `uvx` MCP Server**: [BullModel/bullmodel-mcp-py](https://github.com/BullModel/bullmodel-mcp-py)
+- **n8n Community Node**: [BullModel/n8n-nodes-bullmodel](https://github.com/BullModel/n8n-nodes-bullmodel)
 - **VS Code / Cursor Companion Extension**: [BullModel/bullmodel-vscode](https://github.com/BullModel/bullmodel-vscode)
 - **Discord Community (`$1` Trial Code)**: [discord.gg/7Ga5FXStjb](https://discord.gg/7Ga5FXStjb)
