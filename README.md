@@ -1,5 +1,7 @@
 # BullModel MCP Server (`bullmodel-mcp`)
 
+[![npm version](https://img.shields.io/npm/v/bullmodel-mcp?color=cb3837)](https://www.npmjs.com/package/bullmodel-mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.BullModel%2Fbullmodel--mcp-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=bullmodel)
 [![BullModel/bullmodel-mcp MCP server](https://glama.ai/mcp/servers/BullModel/bullmodel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/BullModel/bullmodel-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-brightgreen.svg)](package.json)
@@ -8,6 +10,10 @@
 ![BullModel Unified AI Gateway — 240+ Models, One API](https://www.bullmodel.com/share.jpg)
 
 Official, read-only, zero-API-key **Model Context Protocol (MCP)** server for [BullModel](https://www.bullmodel.com/?utm_source=mcp&utm_medium=github). Query real-time token pricing, prefix-cache read rates, and measured throughput (`tok/s`) across **220+ live AI models** (Anthropic Claude, OpenAI GPT/Codex, DeepSeek, Google Gemini, Mistral, Qwen), simulate `$1` token budgets, and generate ready-to-run client configurations directly inside your coding agent.
+
+- **npm Package**: [npmjs.com/package/bullmodel-mcp](https://www.npmjs.com/package/bullmodel-mcp) (`npx -y bullmodel-mcp`)
+- **Official MCP Registry**: [`io.github.BullModel/bullmodel-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=bullmodel)
+- **VS Code / Cursor Companion**: [VS Code Marketplace (`BullModel.bullmodel-gateway`)](https://marketplace.visualstudio.com/items?itemName=BullModel.bullmodel-gateway) · [OpenVSX](https://open-vsx.org/extension/BullModel/bullmodel-gateway)
 
 ---
 
